@@ -14,13 +14,13 @@ Aplikasi web berbasis Streamlit untuk evaluasi kualitas bakteriologis air sungai
 ### Lokal
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run cqe_app.py
 ```
 
 ### Deploy ke Streamlit Cloud
 1. Push repo ke GitHub
 2. Buka https://share.streamlit.io
-3. Hubungkan repo dan pilih `app.py`
+3. Hubungkan repo dan pilih `cqe_app.py`
 4. Deploy
 
 ## Regulasi
